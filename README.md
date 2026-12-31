@@ -57,29 +57,27 @@ CampusCircle provides a centralized platform where students can:
 
 ---
 
----
-
 ## 📸 Application Screenshots
 
 ### 🔐 Login and Registration
 
-screenshots/login.png
+![Login and Registration](screenshots/login.png)
 
 ### 📊 Student Dashboard
 
-screenshots/dashboard.png
+![Student Dashboard](screenshots/dashboard.png)
 
 ### ➕ Add Resource
 
-screenshots/add-resource.png
+![Add Resource](screenshots/add-resource.png)
 
 ### 📦 My Resources
 
-screenshots/my-resources.png
+![My Resources](screenshots/my-resources.png)
 
 ### 🤝 Borrowing Requests
 
-screenshots/borrow-requests.png
+![Borrowing Requests](screenshots/borrow-requests.png)
 
 ---
 
